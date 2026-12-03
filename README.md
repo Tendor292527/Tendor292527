@@ -4,7 +4,7 @@
 </p>
 
 
-<h1 align="center">Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/> I'm Tendor </h1>
+<h1 align="center">Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/></h1>
 
 Welcome to my GitHub! Let’s connect, grow, learn, and share the  knowledge together! 🚀
 
@@ -18,7 +18,7 @@ Welcome to my GitHub! Let’s connect, grow, learn, and share the  knowledge tog
 ##  💫 About Me :
 
 
-👋🏻 Hey, I’m @Tendor , a curious mind with a love for all things tech.
+👋🏻 Hey, I’m Software Engineer, a curious mind with a love for all things tech.
 
 🚀 Passionate about coding, problem solving, and building impactful solutions in web & app development, AI/ML, cloud computing, and data science.
 
